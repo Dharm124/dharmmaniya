@@ -19,6 +19,7 @@ const Index: React.FC<IndexProps> = ({ src, isActive }) => {
       className={styles.imageContainer}
     >
       <Image
+        unoptimized
         src={src}
         width={400}
         height={400}

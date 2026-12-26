@@ -70,7 +70,7 @@ const personJsonLd = {
     config.social.github,
     config.social.linkedin,
     config.social.twitter,
-    config.social.instagram,
+    config.social.kaggle,
   ],
 };
 
@@ -90,7 +90,9 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        <link rel="me" href={config.portfoliosHere} />
+        {config.portfoliosHere && (
+          <link rel="me" href={config.portfoliosHere} />
+        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
@@ -105,7 +107,7 @@ export default function RootLayout({
       </head>
       <body>
         <Providers>
-          <SiteFrame githubStars={<GitHubStars className="mr-4" />}>
+          <SiteFrame>
             {children}
           </SiteFrame>
         </Providers>

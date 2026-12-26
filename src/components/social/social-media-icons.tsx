@@ -3,7 +3,8 @@
 import { useInView } from "motion/react";
 import React, { useRef } from "react";
 import { Button } from "../ui/button";
-import { SiGithub, SiInstagram, SiLinkedin, SiX } from "react-icons/si";
+import { SiGithub, SiX } from "react-icons/si";
+import { FaKaggle, FaLinkedin } from "react-icons/fa";
 import { config } from "@/data/config";
 import Link from "next/link";
 
@@ -16,7 +17,7 @@ const BUTTONS = [
   {
     name: "LinkedIn",
     href: config.social.linkedin,
-    icon: <SiLinkedin size={"24"} color={"#fff"} />,
+    icon: <FaLinkedin size={"24"} color={"#fff"} />,
   },
   {
     name: "Twitter",
@@ -24,9 +25,9 @@ const BUTTONS = [
     icon: <SiX size={"24"} color={"#fff"} />,
   },
   {
-    name: "Instagram",
-    href: config.social.instagram,
-    icon: <SiInstagram size={"24"} color={"#fff"} />,
+    name: "Kaggle",
+    href: config.social.kaggle,
+    icon: <FaKaggle size={"24"} color={"#fff"} />,
   },
 ];
 

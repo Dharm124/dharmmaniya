@@ -5,6 +5,7 @@ import { Label } from "./ui/label";
 import { Input } from "./ui/ace-input";
 import { Textarea } from "./ui/ace-textarea";
 import { cn } from "@/lib/utils";
+import { config } from "@/data/config";
 import { useToast } from "./ui/use-toast";
 import { Button } from "./ui/button";
 import { useRouter } from "next/navigation";
@@ -45,10 +46,18 @@ const ContactForm = () => {
 
     setLoading(true);
     try {
-      const res = await fetch("/api/send", {
+      const res = await fetch(`https://formsubmit.co/ajax/${config.email}`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ fullName, email, message }),
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: fullName,
+          email,
+          message,
+          _subject: `Portfolio Contact from ${fullName}`,
+        }),
       });
       if (!res.ok) {
         const data = await res.json();

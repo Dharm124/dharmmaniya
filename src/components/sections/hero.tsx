@@ -11,7 +11,8 @@ import {
 import { usePreloader } from "../preloader";
 import { BlurIn, BoxReveal } from "../reveal-animations";
 import ScrollDownIcon from "../scroll-down-icon";
-import { SiGithub, SiLinkedin, SiX } from "react-icons/si";
+import { SiGithub, SiX } from "react-icons/si";
+import { FaLinkedin } from "react-icons/fa";
 import { config } from "@/data/config";
 
 import SectionWrapper from "../ui/section-wrapper";
@@ -47,7 +48,7 @@ const HeroSection = () => {
                 <p
                   className={cn(
                     "md:self-start mt-4 font-medium text-md text-slate-500 dark:text-zinc-400",
-                    "cursor-default sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
+                    "cursor-default sm:text-xl md:text-xl max-w-lg leading-relaxed "
                   )}
                 >
                   Hi, I am
@@ -83,7 +84,7 @@ const HeroSection = () => {
                 <p
                   className={cn(
                     "md:self-start md:mt-4 font-medium text-md text-slate-500 dark:text-zinc-400",
-                    "cursor-default sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
+                    "cursor-default sm:text-xl md:text-xl max-w-lg leading-relaxed "
                   )}
                 >
                   {config.tagline}
@@ -93,7 +94,7 @@ const HeroSection = () => {
             <div className="mt-8 flex flex-col gap-3 w-fit">
               <Link
                 href={
-                  "https://drive.google.com/file/d/1MTSsUA8V7Po2AsNXT8kZ5sLOpzC8l7qm/view?usp=sharing"
+                  "https://drive.google.com/file/d/1wgiNOT0C5Q9z7tmRTzePJqqXwQDOxoli/view?usp=drive_link"
                 }
                 target="_blank"
                 className="flex-1"
@@ -145,7 +146,7 @@ const HeroSection = () => {
                     className="cursor-can-hover"
                   >
                     <Button variant={"outline"}>
-                      <SiLinkedin size={24} />
+                      <FaLinkedin size={24} />
                     </Button>
                   </Link>
                 </div>

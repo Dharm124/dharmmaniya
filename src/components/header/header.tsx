@@ -65,7 +65,7 @@ const Header = ({ loader, githubStars }: HeaderProps) => {
             <OnlineUsers />
           </div>
         )}
-        {githubStars}
+        {/* GitHub stars removed */}
         <Button
           variant={"ghost"}
           onClick={() => setIsActive(!isActive)}
