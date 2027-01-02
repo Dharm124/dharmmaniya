@@ -2,7 +2,7 @@
 
 Personal 3D interactive portfolio built with Next.js, React Three Fiber, Tailwind CSS, and Motion.
 
-**Live Portfolio:** [https://dharmmaniya.onrender.com/](https://dharmmaniya.onrender.com/)
+**Live Portfolio:** [https://dharmmaniya.vercel.app/](https://dharmmaniya.vercel.app/)
 
 ---
 

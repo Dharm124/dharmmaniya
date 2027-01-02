@@ -27,7 +27,7 @@ const config = {
   tagline:
     "I design and ship production RAG pipelines, forecasting models, and agentic AI systems—measured with real evaluation metrics.",
   email: "maniyadharm@gmail.com",
-  site: "https://github.com/Dharm124",
+  site: "https://dharmmaniya.vercel.app",
 
   // for github stars button
   githubUsername: "Dharm124",
